@@ -45,7 +45,7 @@ export default function LandingPage() {
       background={{ variant: "radial-gradient" }}
       title="Redefining the Dental Experience."
       description="Welcome to an artsy, relaxing sanctuary where elite clinical precision meets unparalleled compassionate care. Guided by Dr. Plummer, we deliver radiant health elegantly tailored to you."
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DyzRRQv3IfYxemNpdMSBdMIpII/uploaded-1779269673079-p1z7ioh7.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DyzRRQv3IfYxemNpdMSBdMIpII/uploaded-1779269673079-p1z7ioh7.jpg?_wi=1"
       imageAlt="Luxurious Dental Clinic Reception"
       mediaAnimation="opacity"
       avatars={[
@@ -72,7 +72,7 @@ export default function LandingPage() {
       description="At Dental Relief, we intentionally broke the sterile, clinical mold. Our practice boasts an artsy, relaxing environment purposefully designed to put you completely at ease."
       subdescription="Dr. Plummer balances a patient-first ethos with clinical mastery. He takes the unhurried time to explain every detail, ensuring you are empowered, comfortable, and flawlessly cared for."
       icon={Sparkles}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DyzRRQv3IfYxemNpdMSBdMIpII/uploaded-1779269673079-p1z7ioh7.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DyzRRQv3IfYxemNpdMSBdMIpII/uploaded-1779269673079-p1z7ioh7.jpg?_wi=2"
       mediaAnimation="slide-up"
     />
   </div>
