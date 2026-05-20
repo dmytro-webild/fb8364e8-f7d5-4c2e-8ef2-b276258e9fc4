@@ -44,7 +44,7 @@ export default function LandingPage() {
       <HeroSplit
       background={{ variant: "radial-gradient" }}
       title="Redefining the Dental Experience."
-      description="Welcome to an artsy, relaxing sanctuary where elite clinical precision meets unparalleled compassionate care. Guided by Dr. Plummer, we deliver radiant health elegantly tailored to you."
+      description="Welcome to an artsy, relaxing sanctuary located at 1537 N Broad St, New Orleans, LA 70119. We combine elite clinical precision with compassionate care. Contact us at +1 504-945-2099."
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DyzRRQv3IfYxemNpdMSBdMIpII/uploaded-1779269673079-p1z7ioh7.jpg?_wi=1"
       imageAlt="Luxurious Dental Clinic Reception"
       mediaAnimation="opacity"
@@ -70,7 +70,7 @@ export default function LandingPage() {
       tag="A Sanctuary of Care"
       title="Uncompromising Attention, Relaxing Atmosphere."
       description="At Dental Relief, we intentionally broke the sterile, clinical mold. Our practice boasts an artsy, relaxing environment purposefully designed to put you completely at ease."
-      subdescription="Dr. Plummer balances a patient-first ethos with clinical mastery. He takes the unhurried time to explain every detail, ensuring you are empowered, comfortable, and flawlessly cared for."
+      subdescription="Visit us at 1537 N Broad St, New Orleans, LA 70119 or call +1 504-945-2099 to schedule your appointment with Dr. Plummer."
       icon={Sparkles}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DyzRRQv3IfYxemNpdMSBdMIpII/uploaded-1779269673079-p1z7ioh7.jpg?_wi=2"
       mediaAnimation="slide-up"
@@ -134,8 +134,8 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       faqs={[
-        { id: "f1", title: "How do I schedule an emergency?", content: "Simply call our concierge line for priority instructions." },
-        { id: "f2", title: "Do you accept new patients?", content: "Yes, we are currently welcoming new patients who appreciate a high-end, comfortable experience." },
+        { id: "f1", title: "How do I schedule an emergency?", content: "Simply call our concierge line at +1 504-945-2099 for priority instructions." },
+        { id: "f2", title: "Where are you located?", content: "We are located at 1537 N Broad St, New Orleans, LA 70119. We look forward to seeing you." },
       ]}
       title="Common Questions"
       description="Everything you need to know about your visits."
@@ -147,14 +147,14 @@ export default function LandingPage() {
       <ContactText
       useInvertedBackground={false}
       background={{ variant: "sparkles-gradient" }}
-      text="Plan your visit to our sanctuary of care. Experience excellence in New Orleans."
+      text="Plan your visit to our sanctuary of care at 1537 N Broad St, New Orleans, LA 70119 or call us at +1 504-945-2099."
     />
   </div>
 
   <div id="footer" data-section="footer">
       <FooterCard
       logoText="Dental Relief"
-      copyrightText="© 2026 Dental Relief. Crafted For Absolute Comfort."
+      copyrightText="© 2026 Dental Relief | 1537 N Broad St, New Orleans, LA 70119 | +1 504-945-2099"
     />
   </div>
       </ReactLenis>
