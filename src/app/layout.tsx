@@ -11,8 +11,8 @@ import { Cormorant_Garamond } from "next/font/google";
 
 
 export const metadata: Metadata = {
-  title: 'Dental Relief | Luxury Dental Care by Dr. Plummer',
-  description: 'Dental Relief is a luxury dental practice in New Orleans led by Dr. Plummer, offering bespoke, patient-centered care in a serene, artsy environment.',
+  title: 'Dental Relief | Elite Dental Artistry',
+  description: 'Welcome to a relaxing dental sanctuary where elite clinical precision meets compassionate care.',
   openGraph: {
     "title": "Dental Relief | Luxury Dental Care",
     "description": "Luxury dental care with elite clinical precision in New Orleans.",
