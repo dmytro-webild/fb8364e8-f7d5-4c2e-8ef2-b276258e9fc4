@@ -59,7 +59,7 @@ export default function LandingPage() {
       }}
       title="Redefining the Dental Experience."
       description="Welcome to an artsy, relaxing sanctuary where elite clinical precision meets unparalleled compassionate care. Guided by Dr. Plummer, we deliver radiant health elegantly tailored to you."
-      imageSrc="http://img.b2bpic.net/free-photo/minimalist-office-interior-design_23-2151826293.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/minimalist-office-interior-design_23-2151826293.jpg?_wi=1"
       imageAlt="Luxurious Dental Clinic Reception"
       mediaAnimation="opacity"
       avatars={[
@@ -123,7 +123,7 @@ export default function LandingPage() {
       description="At Dental Relief, we intentionally broke the sterile, clinical mold. Our practice boasts an artsy, relaxing environment purposefully designed to put you completely at ease."
       subdescription="Dr. Plummer balances a patient-first ethos with clinical mastery. He takes the unhurried time to explain every detail, ensuring you are empowered, comfortable, and flawlessly cared for."
       icon={Sparkles}
-      imageSrc="http://img.b2bpic.net/free-photo/revealing-shot-orthodontic-chair-with-nobody-teeth-x-ray-images-modern-display_482257-14035.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/revealing-shot-orthodontic-chair-with-nobody-teeth-x-ray-images-modern-display_482257-14035.jpg?_wi=1"
       mediaAnimation="slide-up"
     />
   </div>
@@ -151,7 +151,7 @@ export default function LandingPage() {
             },
           ],
           reverse: false,
-          imageSrc: "http://img.b2bpic.net/free-photo/minimalist-office-interior-design_23-2151826293.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/minimalist-office-interior-design_23-2151826293.jpg?_wi=2",
           imageAlt: "modern dental clinic lounge interior",
         },
         {
@@ -171,7 +171,7 @@ export default function LandingPage() {
             },
           ],
           reverse: true,
-          imageSrc: "http://img.b2bpic.net/free-photo/revealing-shot-orthodontic-chair-with-nobody-teeth-x-ray-images-modern-display_482257-14035.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/revealing-shot-orthodontic-chair-with-nobody-teeth-x-ray-images-modern-display_482257-14035.jpg?_wi=2",
           imageAlt: "modern dental clinic lounge interior",
         },
         {
@@ -191,7 +191,7 @@ export default function LandingPage() {
             },
           ],
           reverse: false,
-          imageSrc: "http://img.b2bpic.net/free-photo/female-patient-smiling-while-talking-doctor_107420-73983.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/female-patient-smiling-while-talking-doctor_107420-73983.jpg?_wi=1",
           imageAlt: "modern dental clinic lounge interior",
         },
       ]}
@@ -211,7 +211,7 @@ export default function LandingPage() {
           name: "Sarah J.",
           role: "Patient",
           testimonial: "I fell on a Saturday, broke my tooth, and he took time out of his day on Sunday to repair my tooth. Amazing care.",
-          imageSrc: "http://img.b2bpic.net/free-photo/female-patient-smiling-while-talking-doctor_107420-73983.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/female-patient-smiling-while-talking-doctor_107420-73983.jpg?_wi=2",
         },
         {
           id: "2",
